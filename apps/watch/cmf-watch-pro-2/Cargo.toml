@@ -5,8 +5,8 @@ edition.workspace = true
 publish.workspace = true
 
 [dependencies]
-cmf-wp2-app = { git = "https://github.com/cmf-tech-community/cmf-watch-sdk", rev = "cccaf794a372f98ec223ffa6f25db0960cb1c1c6" }
-cmf-wp2-ui = { git = "https://github.com/cmf-tech-community/cmf-watch-sdk", rev = "cccaf794a372f98ec223ffa6f25db0960cb1c1c6" }
+cmf-wp2-app = { git = "https://github.com/fmctools/cmf-watch-sdk", branch = "main" }
+cmf-wp2-ui = { git = "https://github.com/fmctools/cmf-watch-sdk", branch = "main" }
 
 [build-dependencies]
 png = "0.18"

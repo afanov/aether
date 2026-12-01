@@ -32,12 +32,12 @@ dependencies = [
 [[package]]
 name = "cmf-wp2-app"
 version = "0.1.0"
-source = "git+https://github.com/cmf-tech-community/cmf-watch-sdk?rev=cccaf794a372f98ec223ffa6f25db0960cb1c1c6#cccaf794a372f98ec223ffa6f25db0960cb1c1c6"
+source = "git+https://github.com/fmctools/cmf-watch-sdk?branch=main#11a0974d17fd06cc2e82534a29076c0d26e6857d"
 
 [[package]]
 name = "cmf-wp2-ui"
 version = "0.1.0"
-source = "git+https://github.com/cmf-tech-community/cmf-watch-sdk?rev=cccaf794a372f98ec223ffa6f25db0960cb1c1c6#cccaf794a372f98ec223ffa6f25db0960cb1c1c6"
+source = "git+https://github.com/fmctools/cmf-watch-sdk?branch=main#11a0974d17fd06cc2e82534a29076c0d26e6857d"
 dependencies = [
  "cmf-wp2-app",
  "wp2-core",
@@ -114,7 +114,7 @@ checksum = "3a219298ac11a56ea9a6d2120044824d6f01aeb034955e7af7bc16858527deea"
 [[package]]
 name = "wp2-core"
 version = "0.1.0"
-source = "git+https://github.com/cmf-tech-community/cmf-watch-sdk?rev=cccaf794a372f98ec223ffa6f25db0960cb1c1c6#cccaf794a372f98ec223ffa6f25db0960cb1c1c6"
+source = "git+https://github.com/fmctools/cmf-watch-sdk?branch=main#11a0974d17fd06cc2e82534a29076c0d26e6857d"
 
 [[package]]
 name = "zlib-rs"

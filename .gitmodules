@@ -1,3 +1,4 @@
 [submodule ".sdk/cmf-watch-sdk"]
 	path = .sdk/cmf-watch-sdk
-	url = https://github.com/cmf-tech-community/cmf-watch-sdk
+	url = https://github.com/fmctools/cmf-watch-sdk
+	branch = main
