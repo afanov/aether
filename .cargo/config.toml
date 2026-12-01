@@ -1,0 +1,9 @@
+[env]
+WP2_SIM_ROOT = { value = "target", relative = true }
+
+[target.'cfg(not(target_os = "none"))']
+rustflags = ["--cfg", "wp2_sim"]
+
+[target.thumbv7em-none-eabi]
+runner = "apps/watch/cmf-watch-pro-2/install.sh"
+rustflags = ["-C", "link-arg=-Tapp.ld", "-C", "link-arg=--emit-relocs"]

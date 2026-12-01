@@ -1,0 +1,18 @@
+[package]
+name = "cmf-watch-pro-2"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+cmf-wp2-app = { git = "https://github.com/cmf-tech-community/cmf-watch-sdk", rev = "cccaf794a372f98ec223ffa6f25db0960cb1c1c6" }
+cmf-wp2-ui = { git = "https://github.com/cmf-tech-community/cmf-watch-sdk", rev = "cccaf794a372f98ec223ffa6f25db0960cb1c1c6" }
+
+[build-dependencies]
+png = "0.18"
+
+[[bin]]
+name = "aether"
+path = "src/main.rs"
+test = false
+bench = false

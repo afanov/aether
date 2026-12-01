@@ -1,0 +1,19 @@
+[workspace]
+resolver = "3"
+members = ["apps/watch/*"]
+exclude = [".sdk"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[profile.release]
+lto = true
+
+[profile.release.package.cmf-watch-pro-2]
+opt-level = "z"
+codegen-units = 1
+
+[profile.release.package.cmf-wp2-app]
+opt-level = "z"
